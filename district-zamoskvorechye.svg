@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">Замоскворечье</title><desc id="d">Стилизованные купеческие дома и церковные главы</desc>
+  <rect width="800" height="500" fill="#f5e8cf"/>
+  <rect y="380" width="800" height="120" fill="#d7c09c"/>
+  <rect x="55" y="205" width="220" height="180" fill="#2b6671"/>
+  <path d="M45 205L165 135L285 205Z" fill="#1b2b30"/>
+  <rect x="500" y="225" width="235" height="160" fill="#b94137"/>
+  <path d="M485 225L618 155L750 225Z" fill="#843129"/>
+  <rect x="330" y="170" width="105" height="215" fill="#f7f3ea"/>
+  <path d="M345 170Q382 85 420 170Z" fill="#efc775"/>
+  <circle cx="382" cy="89" r="8" fill="#b94137"/>
+  <g fill="#f7f3ea"><rect x="90" y="250" width="42" height="52"/><rect x="195" y="250" width="42" height="52"/></g>
+  <g fill="#f7f3ea"><rect x="545" y="270" width="42" height="52"/><rect x="650" y="270" width="42" height="52"/></g>
+  <text x="45" y="470" fill="#843129" font-family="Georgia, serif" font-size="43" font-weight="700">ЗАМОСКВОРЕЧЬЕ</text>
+</svg>

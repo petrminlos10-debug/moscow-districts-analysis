@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Заглушка фотографии</title>
+  <desc id="desc">Силуэт человека с пометкой заполнить</desc>
+  <rect width="500" height="500" rx="250" fill="#eee7db"/>
+  <circle cx="250" cy="185" r="82" fill="#81aeb1"/>
+  <path d="M95 440c18-110 74-163 155-163s137 53 155 163" fill="#2b6671"/>
+</svg>

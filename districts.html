@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Путеводитель по восьми районам Москвы">
+    <title>Районы Москвы — каталог</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+    <div class="page">
+        <header class="site-header">
+            <a class="brand" href="./index.html" aria-label="На главную">
+                <span class="brand__mark" aria-hidden="true">М</span>
+                <span>
+                    <strong>Районы Москвы</strong>
+                    <small>городской путеводитель</small>
+                </span>
+            </a>
+
+            <nav aria-label="Основная навигация">
+                <ul class="main-nav">
+                    <li><a href="./index.html">Главная</a></li>
+                    <li><a class="active" aria-current="page" href="./districts.html">Районы</a></li>
+                    <li><a href="./about.html">Об авторе</a></li>
+                    <li><a href="./review.html">Отзыв</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-intro">
+                <p class="eyebrow">Городской каталог</p>
+                <h1>Районы Москвы</h1>
+                <p>
+                    Восемь районов с разным характером, архитектурой
+                    и маршрутами для прогулок.
+                </p>
+            </section>
+
+            <nav class="inner-nav" aria-label="Навигация по странице районов">
+                <span>На этой странице:</span>
+                <a href="#district-list-section">Районы</a>
+                <a href="#route-tips">Как выбрать маршрут</a>
+            </nav>
+
+            <section id="district-list-section" class="content-section">
+                <div class="section-heading">
+                    <p class="eyebrow">Раздел 1</p>
+                    <h2>Выберите район</h2>
+                </div>
+
+                <ul id="district-list" class="district-list">
+                    <li class="loading-message">Загружаем данные о районах…</li>
+                </ul>
+
+                <noscript>
+                    <p class="error-message">
+                        Карточки районов временно недоступны.
+                    </p>
+                </noscript>
+                <a class="back-link" href="#top">↑ К началу страницы</a>
+            </section>
+
+            <section id="route-tips" class="content-section content-section--tinted">
+                <div class="section-heading">
+                    <p class="eyebrow">Раздел 2</p>
+                    <h2>Как выбрать маршрут</h2>
+                </div>
+                <div class="code-explanation">
+                    <p>
+                        Для знакомства со старой Москвой подойдут Арбат,
+                        Замоскворечье и Хамовники.
+                    </p>
+                    <p>
+                        Для прогулок на природе можно выбрать Сокольники,
+                        Измайлово или Строгино.
+                    </p>
+                </div>
+                <a class="back-link" href="#top">↑ К началу страницы</a>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Районы Москвы</p>
+            <a href="#top">Наверх ↑</a>
+        </footer>
+    </div>
+
+    <script src="./js/districts.js"></script>
+</body>
+</html>

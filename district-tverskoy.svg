@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">Тверской район</title><desc id="d">Стилизованный театр и городские огни</desc>
+  <rect width="800" height="500" fill="#22383e"/>
+  <circle cx="115" cy="85" r="48" fill="#efc775"/>
+  <rect x="145" y="190" width="510" height="220" fill="#f7f3ea"/>
+  <path d="M115 190L400 75L685 190Z" fill="#b94137"/>
+  <g fill="#2b6671"><rect x="205" y="235" width="58" height="128"/><rect x="305" y="235" width="58" height="128"/><rect x="405" y="235" width="58" height="128"/><rect x="505" y="235" width="58" height="128"/></g>
+  <g fill="#efc775"><circle cx="82" cy="250" r="9"/><circle cx="712" cy="235" r="9"/><circle cx="748" cy="290" r="9"/></g>
+  <text x="48" y="470" fill="#f7f3ea" font-family="Georgia, serif" font-size="52" font-weight="700">ТВЕРСКОЙ</text>
+</svg>

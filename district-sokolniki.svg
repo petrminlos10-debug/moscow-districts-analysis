@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">Сокольники</title><desc id="d">Стилизованные аллеи большого парка</desc>
+  <rect width="800" height="500" fill="#dcebd8"/>
+  <path d="M330 500L385 205H415L470 500Z" fill="#f1dfca"/>
+  <g fill="#4d7b58"><circle cx="115" cy="145" r="92"/><circle cx="245" cy="120" r="82"/><circle cx="555" cy="125" r="86"/><circle cx="690" cy="155" r="98"/></g>
+  <g fill="#76553c"><rect x="102" y="150" width="26" height="250"/><rect x="232" y="130" width="25" height="245"/><rect x="543" y="135" width="25" height="245"/><rect x="677" y="165" width="27" height="240"/></g>
+  <circle cx="400" cy="180" r="42" fill="#efc775"/>
+  <text x="48" y="470" fill="#1b2b30" font-family="Georgia, serif" font-size="50" font-weight="700">СОКОЛЬНИКИ</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">Даниловский район</title><desc id="d">Стилизованная промышленная архитектура и башня</desc>
+  <rect width="800" height="500" fill="#e5dfd4"/>
+  <rect y="380" width="800" height="120" fill="#a99b88"/>
+  <rect x="60" y="210" width="280" height="175" fill="#b94137"/>
+  <path d="M60 210L115 160L165 210L220 160L275 210L340 160V210Z" fill="#843129"/>
+  <rect x="490" y="170" width="225" height="215" fill="#2b6671"/>
+  <path d="M410 385L445 80L480 385Z" fill="#1b2b30"/>
+  <g stroke="#f7f3ea" stroke-width="8"><path d="M421 300H468"/><path d="M426 250H463"/><path d="M432 200H457"/><path d="M438 150H451"/></g>
+  <g fill="#f7f3ea"><rect x="105" y="260" width="48" height="58"/><rect x="205" y="260" width="48" height="58"/><rect x="535" y="220" width="44" height="56"/><rect x="630" y="220" width="44" height="56"/></g>
+  <text x="48" y="470" fill="#f7f3ea" font-family="Georgia, serif" font-size="47" font-weight="700">ДАНИЛОВСКИЙ</text>
+</svg>

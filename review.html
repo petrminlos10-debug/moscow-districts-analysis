@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Форма отзыва о районе Москвы">
+    <title>Районы Москвы — оставить отзыв</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+</head>
+<body id="top">
+    <div class="page">
+        <header class="site-header">
+            <a class="brand" href="./index.html" aria-label="На главную">
+                <span class="brand__mark" aria-hidden="true">М</span>
+                <span>
+                    <strong>Районы Москвы</strong>
+                    <small>городской путеводитель</small>
+                </span>
+            </a>
+
+            <nav aria-label="Основная навигация">
+                <ul class="main-nav">
+                    <li><a href="./index.html">Главная</a></li>
+                    <li><a href="./districts.html">Районы</a></li>
+                    <li><a href="./about.html">Об авторе</a></li>
+                    <li><a class="active" aria-current="page" href="./review.html">Отзыв</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="page-intro">
+                <p class="eyebrow">Город глазами жителей</p>
+                <h1>Оцените район Москвы</h1>
+                <p>
+                    Расскажите, каким вы увидели район и что особенно
+                    запомнилось во время прогулки.
+                </p>
+            </section>
+
+            <nav class="inner-nav" aria-label="Навигация по странице отзыва">
+                <span>На этой странице:</span>
+                <a href="#review-form-section">Форма</a>
+                <a href="#review-tips">Советы для отзыва</a>
+            </nav>
+
+            <section id="review-form-section" class="content-section">
+                <div class="section-heading">
+                    <p class="eyebrow">Раздел 1</p>
+                    <h2>Форма отзыва</h2>
+                </div>
+
+                <form class="review-form"
+                      action="https://postman-echo.com/get"
+                      method="get"
+                      target="_blank">
+                    <div class="form-field">
+                        <label for="district-name">Название района</label>
+                        <input id="district-name" type="text" name="district_name"
+                               value="Арбат" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="district-rating">Оценка района от 1 до 10</label>
+                        <input id="district-rating" type="number" name="district_rating"
+                               min="1" max="10" value="8" required>
+                    </div>
+
+                    <fieldset class="form-field">
+                        <legend>Удобно ли здесь гулять пешком?</legend>
+                        <label class="radio-label">
+                            <input type="radio" name="walkability" value="yes" checked>
+                            Да
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="walkability" value="no">
+                            Нет
+                        </label>
+                    </fieldset>
+
+                    <div class="form-field">
+                        <label for="visit-purpose">Главная цель визита</label>
+                        <select id="visit-purpose" name="visit_purpose">
+                            <option value="architecture">Архитектура</option>
+                            <option value="parks" selected>Парки и прогулки</option>
+                            <option value="culture">Культура</option>
+                            <option value="food">Кафе и рестораны</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="comment">Комментарий</label>
+                        <textarea id="comment" name="district_comment"
+                                  rows="5">Особенно понравился спокойный пешеходный маршрут.</textarea>
+                    </div>
+
+                    <input type="hidden" name="project" value="moscow_districts">
+
+                    <button class="button button--primary" type="submit">
+                        Отправить отзыв
+                    </button>
+                </form>
+
+                <a class="back-link back-link--block" href="#top">↑ К началу страницы</a>
+            </section>
+
+            <section id="review-tips" class="content-section content-section--tinted">
+                <div class="section-heading">
+                    <p class="eyebrow">Раздел 2</p>
+                    <h2>Что можно отметить в отзыве</h2>
+                </div>
+                <p>
+                    Расскажите об архитектуре, удобстве пешеходных маршрутов,
+                    транспорте, парках и местах, которые вы хотели бы посетить снова.
+                </p>
+                <a class="back-link" href="#top">↑ К началу страницы</a>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Районы Москвы</p>
+            <a href="#top">Наверх ↑</a>
+        </footer>
+    </div>
+</body>
+</html>

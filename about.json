@@ -1,0 +1,26 @@
+{
+    "program": {
+        "name": "География глобальных изменений и геоинформационные технологии",
+        "description": "Лучший факультетет",
+        "url": "https://www.hse.ru/ba/geography/"
+    },
+    "student": {
+        "name": "Минлос Петр Филиппович",
+        "email": "pyfiminlos@edu.hse.ru",
+        "photo": "./images/chelik.jpg",
+        "task1_url": "https://www.hse.ru/staff/bkuramagomedov/",
+        "task2_url": "https://www.hse.ru/staff/bkuramagomedov/"
+    },
+    "supervisor": {
+        "name": "Аверкиева Ксения Васильевна",
+        "email": "akverkieva@hse.ru",
+        "photo": "./images/averkieva.png",
+        "url": "https://www.hse.ru/org/persons/179580502/"
+    },
+    "manager": {
+        "name": "Солдатова Яна Алексеевна",
+        "email": "yasoldatovaa@hse.ru",
+        "photo": "./images/soldatova.png",
+        "url": "https://www.hse.ru/org/persons/507996175/"
+    }
+}

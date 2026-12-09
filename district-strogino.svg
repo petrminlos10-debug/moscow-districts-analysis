@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">Строгино</title><desc id="d">Стилизованная река и современная жилая застройка</desc>
+  <rect width="800" height="500" fill="#cfe5ee"/>
+  <circle cx="670" cy="90" r="58" fill="#efc775"/>
+  <path d="M0 300C180 265 315 350 470 315C630 278 690 320 800 300V500H0Z" fill="#4f91a8"/>
+  <rect x="75" y="105" width="105" height="215" fill="#f7f3ea"/>
+  <rect x="205" y="150" width="115" height="170" fill="#2b6671"/>
+  <rect x="505" y="135" width="110" height="175" fill="#f7f3ea"/>
+  <g fill="#81aeb1"><rect x="98" y="145" width="22" height="30"/><rect x="138" y="145" width="22" height="30"/><rect x="98" y="205" width="22" height="30"/><rect x="138" y="205" width="22" height="30"/></g>
+  <g fill="#f7f3ea"><rect x="230" y="190" width="24" height="31"/><rect x="275" y="190" width="24" height="31"/></g>
+  <g fill="#81aeb1"><rect x="530" y="175" width="22" height="30"/><rect x="575" y="175" width="22" height="30"/></g>
+  <path d="M390 330l70-50 72 50z" fill="#b94137"/>
+  <text x="48" y="470" fill="#f7f3ea" font-family="Georgia, serif" font-size="54" font-weight="700">СТРОГИНО</text>
+</svg>

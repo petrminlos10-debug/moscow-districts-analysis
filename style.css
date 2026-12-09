@@ -1,0 +1,465 @@
+/* Общие настройки */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: #222222;
+    background-color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: #245c73;
+}
+
+code {
+    padding: 2px 4px;
+    background-color: #eeeeee;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+/* Шапка сайта */
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 24px;
+    border-bottom: 1px solid #cccccc;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #222222;
+    text-decoration: none;
+}
+
+.brand__mark {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: #a52a2a;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.brand strong,
+.brand small {
+    display: block;
+}
+
+.brand small {
+    color: #666666;
+    font-size: 12px;
+}
+
+/* Главное меню */
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.main-nav a {
+    display: block;
+    padding: 8px 12px;
+    color: #222222;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    background-color: #eeeeee;
+}
+
+.main-nav a.active {
+    color: white;
+    background-color: #245c73;
+}
+
+/* Первый экран главной страницы */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 48px;
+    background-color: #f5f5f5;
+}
+
+.hero__content {
+    flex: 1 1 55%;
+}
+
+.hero__image {
+    flex: 1 1 35%;
+    width: 40%;
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 42px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 30px;
+}
+
+h3 {
+    margin-top: 0;
+    font-size: 21px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    color: #a52a2a;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Кнопки */
+.button {
+    display: inline-block;
+    padding: 9px 14px;
+    border: 1px solid #777777;
+    color: #222222;
+    background-color: white;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button--primary {
+    color: white;
+    background-color: #a52a2a;
+    border-color: #a52a2a;
+}
+
+/* Навигация внутри страницы */
+.inner-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 24px;
+    border-top: 1px solid #cccccc;
+    border-bottom: 1px solid #cccccc;
+}
+
+.inner-nav span {
+    color: #555555;
+    font-weight: bold;
+}
+
+.inner-nav a {
+    padding: 4px 8px;
+    background-color: #e4eff3;
+    text-decoration: none;
+}
+
+/* Обычные разделы */
+.page-intro,
+.content-section {
+    padding: 40px 48px;
+}
+
+.page-intro,
+.content-section--tinted {
+    background-color: #f5f5f5;
+}
+
+.content-section {
+    scroll-margin-top: 10px;
+}
+
+.section-heading {
+    margin-bottom: 24px;
+}
+
+/* Карточки районов */
+.district-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.district-card {
+    display: flex;
+    flex: 1 1 230px;
+    max-width: calc(25% - 12px);
+    flex-direction: column;
+    border: 1px solid #cccccc;
+}
+
+.district-card > img {
+    width: 100%;
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
+}
+
+.district-card__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 14px;
+}
+
+.district-card__body h2 {
+    font-size: 24px;
+}
+
+.district-card__body > p {
+    color: #555555;
+}
+
+.district-details {
+    margin: 0 0 16px;
+}
+
+.district-details div {
+    padding: 8px 0;
+    border-top: 1px solid #dddddd;
+}
+
+.district-details dt {
+    color: #555555;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.district-details dd {
+    margin: 2px 0 0;
+}
+
+.district-card .button {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* Служебные сообщения */
+.loading-message,
+.error-message {
+    width: 100%;
+    padding: 12px;
+}
+
+.loading-message {
+    background-color: #eeeeee;
+}
+
+.error-message {
+    color: #7d2020;
+    background-color: #f7dddd;
+}
+
+.code-explanation {
+    max-width: 750px;
+    padding: 16px;
+    border-left: 4px solid #245c73;
+    background-color: white;
+}
+
+/* Страница об авторе */
+.about-panel,
+.person-panel {
+    max-width: 850px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+.person-panel {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.person-photo {
+    flex: 0 0 150px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+}
+
+.person-info {
+    flex: 1 1 auto;
+}
+
+.person-info p {
+    margin: 6px 0;
+}
+
+.text-link {
+    display: inline-block;
+    margin: 4px 4px 4px 0;
+    padding: 4px 7px;
+}
+
+.text-link {
+    background-color: #e4eff3;
+    text-decoration: none;
+}
+
+.text-link[href=""],
+.person-info p:empty {
+    display: none;
+}
+
+/* Форма */
+.review-form {
+    max-width: 700px;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    background-color: #f5f5f5;
+}
+
+.form-field {
+    margin: 0 0 18px;
+    padding: 0;
+    border: 0;
+}
+
+.form-field > label,
+.form-field legend {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #777777;
+    background-color: white;
+    font: inherit;
+}
+
+.radio-label {
+    margin-right: 16px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 24px;
+    font-weight: bold;
+}
+
+.back-link--block {
+    display: block;
+}
+
+/* Подвал */
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 16px 24px;
+    color: white;
+    background-color: #333333;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer a {
+    color: white;
+}
+
+/* Планшет: две карточки в строке */
+@media (max-width: 900px) {
+    .site-header {
+        justify-content: center;
+    }
+
+    .district-card {
+        max-width: calc(50% - 8px);
+    }
+}
+
+/* Телефон: одна карточка в строке */
+@media (max-width: 650px) {
+    .brand,
+    .main-nav {
+        justify-content: center;
+    }
+
+    .main-nav a {
+        padding: 7px;
+        font-size: 14px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 28px 20px;
+    }
+
+    .hero__content {
+        flex-basis: auto;
+    }
+
+    .hero__image {
+        width: 90%;
+        order: -1;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .page-intro,
+    .content-section {
+        padding: 30px 20px;
+    }
+
+    .person-panel {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .district-card {
+        max-width: 100%;
+    }
+
+    .inner-nav span {
+        width: 100%;
+    }
+}
