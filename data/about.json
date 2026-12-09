@@ -1,15 +1,15 @@
 {
     "program": {
         "name": "География глобальных изменений и геоинформационные технологии",
-        "description": "Лучший факультетет",
+        "description": "Образовательная программа по географии и геоинформационным технологиям.",
         "url": "https://www.hse.ru/ba/geography/"
     },
     "student": {
         "name": "Минлос Петр Филиппович",
         "email": "pyfiminlos@edu.hse.ru",
         "photo": "./images/chelik.jpg",
-        "task1_url": "https://www.hse.ru/staff/bkuramagomedov/",
-        "task2_url": "https://www.hse.ru/staff/bkuramagomedov/"
+        "task1_url": "",
+        "task2_url": "https://petrminlos10-debug.github.io/moscow-districts-analysis/"
     },
     "supervisor": {
         "name": "Аверкиева Ксения Васильевна",
